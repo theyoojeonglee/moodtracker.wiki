@@ -14,3 +14,8 @@ cd .git
 vi config
 ```
 - change url to https://\<github-id\>:\<personal-access-token\>@github.com/theyoojeonglee/moodtracker.git
+
+### Set user
+```
+git config user.name "github-id"
+git config user.email "your-email-here"
